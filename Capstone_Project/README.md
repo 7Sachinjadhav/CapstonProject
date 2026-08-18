@@ -132,7 +132,7 @@ Open your browser at `http://localhost:8501`.
 ---
 
 ## 🔗 Live Deployment
-- **Streamlit Community Cloud**: [Click Here to Access Live App](https://streamlit.io/) *(Update with your live URL)*
+- **Streamlit Community Cloud**: [Click Here to Access Live App](https://capstonproject-fkt7cyo4ecsavigjuwgq8z.streamlit.app/) 
 
 ---
 
